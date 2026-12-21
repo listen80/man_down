@@ -1,0 +1,15 @@
+{
+  "name": "man-down",
+  "version": "1.0.0",
+  "private": true,
+  "description": "向下跳跃挑战：操控角色不断下落躲避障碍、冲击高分。基于 small-canvas-game-engine",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node tools/copy-assets.mjs",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^8.4.2"
+  }
+}
