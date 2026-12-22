@@ -1,6 +1,6 @@
 # Man Down（男人下百层）
 
-向下跳跃挑战：操控角色不断下落躲避障碍、冲击高分。基于 [small-canvas-game-engine](https://github.com/listen80/small-canvas-game-engine) 自研 Canvas 2D 引擎。
+向下跳跃挑战：操控角色不断下落躲避障碍、冲击高分。基于 [small-game-engine](https://github.com/listen80/small-game-engine) 自研 Canvas 2D 引擎。
 
 ## 预览
 
@@ -27,7 +27,7 @@ man_down/
 
 ```bash
 # 1. 先在引擎仓库启动 dev 服务（localhost:5173）
-cd ../small-canvas-game-engine && npm install && npm run dev
+cd ../small-game-engine && npm install && npm run dev
 
 # 2. 另开终端启动本游戏
 cd ../man_down && npm install && npm run dev
