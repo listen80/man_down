@@ -25,7 +25,7 @@ export default defineConfig({
   base: "./",
   plugins: [rewriteEngineImportmap()],
   build: {
-    outDir: "docs",
+    outDir: "dist",
     emptyOutDir: true,
     rollupOptions: {
       // Engine 外部化，运行时由 importmap 提供
